@@ -1,0 +1,561 @@
+[
+    {
+        "network" : "visa",
+        "code" : "13.6",
+        "evidence" : [
+            "Proof of refund issuance: Provide refund transaction logs, timestamps, and confirmation numbers",
+            "Bank or processor statements: Show when the refund was issued and that it matches with the disputed charge.",
+            "Customer communications: If the refund was promised or denied, include relevant messages or policy explanations.",
+            "Return and refund policies: Show the clear terms agreed to at purchase and how the customer did (or didn’t) meet them.",
+            "Delivery confirmation: If the dispute involves returned goods, provide tracking details showing whether the return was received and processed"
+        ]
+    },
+    {
+        "network" : "visa",
+        "code" : "13.7",
+        "evidence" : [
+            "Cancellation policy: Provide a copy of your refund or cancellation terms and proof that the customer agreed to them at checkout or signup",
+            "Cancellation request logs: If the customer didn’t submit a cancellation request, show that no record exists.",
+            "Usage logs (for services or subscriptions): If the customer continued to use the service after cancellation, provide access logs or usage timestamps.",
+            "Refund processing confirmation: If a refund was issued, provide transaction logs showing the refund amount and processing date.",
+            "Customer communications: The customer is obligated to proactively communicate the issue before filing a dispute. If the customer was informed about non-refundable terms or given an alternative resolution, include this."
+        ]
+    },
+    {
+        "network" : "visa",
+        "code": "12.6.1",
+        "evidence":[
+            "System log",
+            "Transaction confirmation",
+            "Customer communications",
+            "Terms from site",
+            "CVV and AVS checks"
+        ]
+    },
+    {
+        "network":"visa",
+        "code":"12.6.2",
+        "evidence":[
+            "Payment logs: Show that no alternative payment was received or that the charge was valid.",
+            "Refund records (if applicable): If a duplicate charge occurred and was already refunded, provide proof.",
+            "Pre-authorization details: If the charge was a temporary hold that later cleared, include transaction timestamps.",
+            "Transaction receipts: Provide itemized receipts showing the final payment method used.",
+            "Split payment documentation: If the customer used multiple payment methods, show records of each payment.",
+            "Customer communications: The customer is obligated to proactively communicate the issue before filing a dispute. If the cardholder inquired about the charge before disputing, include support responses clarifying the transaction.",
+            "Compare timestamps of alleged duplicate transactions: If one was a hold and the other was a final charge, this can explain the confusion.",
+            "Show transaction matching records: If the customer claimed they paid by cash but the system only recorded a card payment, include this."
+        ]
+    },
+    {
+        "network":"visa",
+        "code":"10.3",
+        "evidence":[
+            "EMV transaction data: If the transaction was completed using a chip and PIN, provide details showing the cardholder’s participation.",
+            "Signed receipt: If a signature was captured, provide it so that it can be compared to the cardholder’s signature on file.",
+            "Surveillance footage: If available, include timestamps or images showing the cardholder at the point of sale.",
+            "Merchant logs and POS data: Provide details of the transaction, including card type, method of entry, and authorization response.",
+            "Customer communications: The customer is obligated to proactively communicate the issue before filing a dispute. If the customer contacted you about the transaction before disputing, include any relevant interactions."
+        ]
+    },
+    {
+        "network":"visa",
+        "code":"10.4",
+        "evidence":[
+            "AVS and CVV matching: If the billing address and CVV matched, show these results to support the legitimacy of the transaction.",
+            "Device and IP address data: Show that the transaction was completed using a known device or from a location consistent with previous customer activity.",
+            "Order and transaction history: If the cardholder has successfully completed past purchases, include the pattern of legitimate transactions.",
+            "Customer communications: The customer is obligated to proactively communicate the issue before filing a dispute. If the cardholder contacted support about the purchase before disputing, provide chat or email logs.",
+            "Terms and conditions agreement: For subscriptions or digital goods, show proof that the customer agreed to the purchase terms."
+        ]
+    },
+    {
+        "network":"visa",
+        "code":"12.2",
+        "evidence":[
+            "Transaction logs: Provide detailed transaction logs showing the original intent of the transaction (debit or credit) and how it was actually processed.",
+            "Merchant records: Show internal records or communications that indicate the intended transaction type.",
+            "Correction attempt evidence: If you’ve already tried to correct the error, provide documentation of the reversal or correction attempt.",
+            "System error reports: If the incorrect processing was due to a system error, include any relevant error logs or reports.",
+            "Customer communications: Provide any correspondence with the customer acknowledging the error and steps taken to resolve it."
+        ]
+    },
+    {
+        "network":"visa",
+        "code":"12.5",
+        "evidence":[
+            "Order confirmations and receipts: Provide itemized receipts that detail the base price, taxes, fees, and any discounts applied.",
+            "Point-of-sale (POS) data: Present logs and system records showing the pricing presented to the customer during the transaction.",
+            "Customer communications: The customer is obligated to proactively communicate the issue before filing a dispute. Include any pre-purchase communications (emails, website screenshots, or chat logs) that outline the correct amount.",
+            "System logs: If applicable, show that your payment processing system recorded and transmitted the correct amount."
+        ]
+    },
+    {
+        "network":"visa",
+        "code":"13.1",
+        "evidence":[
+            "Proof of shipment and delivery: Provide tracking details, carrier confirmation, or signed delivery receipts.",
+            "Proof of digital access: For digital goods, include login records, download logs, or timestamps of product usage.",
+            "Proof of service completion: Provide appointment records, work logs, or check-in confirmations.",
+            "Customer communications: The customer is obligated to proactively communicate the issue before filing a dispute. Include any customer interactions confirming receipt, troubleshooting requests, or delivery inquiries.",
+            "Terms and policies: Show refund, fulfillment, and delivery policies, including agreement at checkout."
+        ]
+    },
+    {
+        "network":"visa",
+        "code":"13.3",
+        "evidence":[
+            "Marketing materials and listings: Provide screenshots or archived versions of how you presented the item or service at the time of purchase.",
+            "Order and fulfillment records: Show timestamps for purchase, delivery, and any acceptance confirmations.",
+            "Usage logs (if applicable): For digital products, provide logs showing customer login, downloads, or usage post-purchase.",
+            "Customer communications: If the customer reached out about dissatisfaction, show responses offering troubleshooting or solutions.",
+            "Return policies and terms: Display return or refund terms and the customer’s agreement to them",
+            "Technical support logs (if relevant): If the item or service was allegedly defective, provide evidence of troubleshooting attempts or the customer’s lack of engagement in resolution steps."
+        ]
+    },
+    {
+        "network":"visa",
+        "code":"13.4",
+        "evidence":[
+            "Marketing materials and listings: Provide screenshots or archived versions showing the authentic product details as advertised.",
+            "Supplier and certification records: Include invoices, certificates of authenticity, or official distributor agreements",
+            "Order and fulfillment records: Show timestamps for purchase, shipping, and delivery confirmations.",
+            "Customer communications: The customer is obligated to proactively communicate the issue before filing a dispute. If the customer raised concerns before disputing, provide responses that clarified authenticity.",
+            "Return policies and terms: Display terms that were agreed upon regarding product authenticity and returns."
+        ]
+    },
+    {
+        "network":"visa",
+        "code":"13.5",
+        "evidence":[
+            "Marketing materials and listings: Provide screenshots or archived versions of how you presented the item or service at the time of purchase.",
+            "Order and fulfillment records: Show timestamps for purchase, delivery, and any acceptance confirmations.",
+            "Usage logs (if applicable): For digital products, provide logs showing customer login, downloads, or usage after purchase.",
+            "Customer communications: The customer is obligated to proactively communicate the issue before filing a dispute. Include any interactions where customers raised concerns and you offered troubleshooting or clarifications.",
+            "Return policies and terms: Display return or refund terms and show that the customer agreed to them.",
+            "Technical support logs (if relevant): If the item or service was alleged to be defective, provide evidence of troubleshooting attempts or the customer’s lack of engagement in resolution step."
+        ]
+    },
+    {
+        "network":"visa",
+        "code":"13.2",
+        "evidence":[
+            "Cancellation policy: Show proof that the customer agreed to the subscription terms, including any cancellation deadlines.",
+            "Cancellation request records: If the customer never submitted a cancellation request or canceled after the charge was processed, provide system logs showing the exact date and time.",
+            "Usage logs (for digital services): If the customer accessed the service post-cancellation, include timestamps and IP logs.",
+            "Shipping and fulfillment records (for physical goods): If a recurring order was already shipped before cancellation, provide tracking information.",
+            "Customer communications: The customer is obligated to proactively communicate the issue before filing a dispute. If the customer was informed of their billing cycle or non-refundable terms, include chat logs or email confirmations.",
+            "Refund records (if applicable): If a refund was issued before the dispute, show proof of the transaction."
+        ]
+    },
+    {
+        "network":"mastercard",
+        "code":"4860",
+        "evidence":[
+            "Proof of refund issuance: Provide a transaction record showing the credit was processed.",
+            "Refund policy: Show that the cardholder agreed to terms stating when a refund would or wouldn’t be provided.",
+            "Return or cancellation policy: Provide evidence that the cardholder didn’t comply with return or cancellation requirements.",
+            "Customer communications: If you informed the cardholder about refund timelines or non-refundable terms, include these interactions.",
+            "Transaction logs: Show that the charge was valid and no duplicate credit was required"
+        ]
+    },
+    {
+        "network":"mastercard",
+        "code":"4834",
+        "evidence":[
+            "Transaction logs: Show that only one charge was successfully processed.",
+            "Payment processing records: If a duplicate did occur but was voided, reversed, or refunded, provide documentation.",
+            "Receipts and invoices: Show that the charges correspond to different transactions, dates, or services.",
+            "Recurring or installment payment agreements: If the charge is part of a subscription or payment plan, provide the agreement.",
+            "Pre-authorization and settlement proof: Demonstrate that one charge was an authorization hold that later cleared, not an actual duplicate transaction.",
+            "Customer communications: If the cardholder reached out before filing a chargeback, include any relevant interactions confirming their misunderstanding."
+        ]
+    },
+    {
+        "network":"mastercard",
+        "code":"4837",
+        "evidence":[
+            "EMV transaction data: If the transaction was completed with a chip or PIN, provide details showing cardholder participation.",
+            "Signed receipt: If a signature was captured, provide it for comparison with the cardholder’s signature on file.",
+            "Surveillance footage: If available, include timestamps or images showing the cardholder at the point of sale.",
+            "Merchant logs and POS data: Provide details of the transaction, including card type, method of entry, and authorization response.",
+            "3D Secure authentication: If the transaction was authenticated using 3D Secure, provide proof.",
+            "AVS and CVV match: Show that the cardholder provided correct billing details and security codes.",
+            "IP address and device data: Demonstrate that the transaction originated from a familiar device or location associated with the cardholder.",
+            "Customer communications: Include any emails, chats, or support inquiries where the cardholder acknowledges the purchase."
+        ]
+    },
+    {
+        "network":"mastercard",
+        "code":"4831",
+        "evidence":[
+            "Proof of transaction authorization: Provide receipts, invoices, or digital confirmations showing the agreed amount.",
+            "Signed receipts or digital acknowledgment: If the cardholder signed or confirmed the amount, this serves as strong evidence.",
+            "Breakdown of charges: Itemized receipts that show the base price, taxes, fees, tips, or currency conversion details.",
+            "Merchant policies: Show refund, tipping, or pricing policies that you disclosed before the transaction.",
+            "Exchange rate proof: For international transactions, provide documentation of the exchange rate at the time of processing.",
+            "Customer communications: If the cardholder reached out with concerns about the charge before disputing, include those interactions."
+        ]
+    },
+    {
+        "network":"mastercard",
+        "code":"4846",
+        "evidence":[
+            "Exchange rate documentation: Provide time-stamped records showing the exchange rate used at the time of the transaction, along with reference data from reputable financial sources.",
+            "Pricing and communication records: Include screenshots or copies of your website or point-of-sale system displaying pricing information, conversion policies, and any disclaimers about potential fees or fluctuations.",
+            "Transaction records: Offer detailed order confirmations, receipts, and processor logs that show the currency conversion steps and the final charged amount.",
+            "Customer communications: Present any emails or chat transcripts where you informed customers about currency conversion details and potential fees."
+        ]
+    },
+    {
+        "network":"mastercard",
+        "code":"4855",
+        "evidence":[
+            "Proof of shipment and delivery: Provide tracking details, carrier confirmation, or signed delivery receipts.",
+            "Proof of digital access: For digital goods, include login records, download logs, or timestamps of product usage.",
+            "Proof of service completion: Provide appointment records, work logs, check-in confirmations, or service contracts.",
+            "Customer communications: Include any interactions confirming receipt, troubleshooting requests, or delivery inquiries.",
+            "Terms and policies: Show refund, fulfillment, and delivery policies, including agreement at checkout."
+        ]
+    },
+    {
+        "network":"mastercard",
+        "code":"4853",
+        "evidence":[
+            "Proof of product or service description: Provide product listings, service descriptions, and customer agreements that match what was delivered.",
+            "Proof of delivery and acceptance: If the customer signed for or confirmed receipt of the product or service, include this evidence.",
+            "Photographic evidence: Provide images of the item before shipment, including serial numbers or inspection tags.",
+            "Proof of digital access: For digital goods, include logs showing usage, downloads, or customer interactions with the product.",
+            "Customer communications: If the customer didn’t report an issue before filing the chargeback, provide any messages indicating acceptance of the product or service.",
+            "Refund and return policies: Highlight policies agreed to at checkout, especially if the customer bypassed the proper refund process."
+        ]
+    },
+    {
+        "network":"mastercard",
+        "code":"4841",
+        "evidence":[
+            "Proof of subscription agreement: Show that the customer signed up for a recurring charge and agreed to auto-renewal.",
+            "Cancellation policy: Provide terms and conditions stating how and when customers must cancel to avoid charges.",
+            "Proof of non-cancellation: Show that the customer didn’t submit a cancellation request before the billing date.",
+            "Usage logs: For digital goods, provide login records, access logs, downloads, or service usage timestamps.",
+            "Customer communications: If the customer asked about cancellation but didn’t complete it, include chat logs or emails.",
+            "Refund and dispute policies: Show policies regarding cancellations and refunds, especially for digital goods."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"A01",
+        "evidence":[
+            "Proof of authorization: Show that the final transaction amount had a valid authorization.",
+            "Signed agreement or consent: If the customer agreed to additional charges (for example, hotel incidentals, car rental fees), provide signed documents.",
+            "Itemized invoice or receipt: Break down all charges, including gratuities, fees, and incidentals.",
+            "Customer communications: If you informed the customer about additional fees and they acknowledged them, provide emails or chat logs."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"C02",
+        "evidence":[
+            "Proof of refund issuance: Provide a transaction record showing the credit was processed, including date and amount.",
+            "Refund policy: Show that the cardholder agreed to terms stating when a refund would or wouldn’t be provided.",
+            "Return or cancellation policy: Provide evidence that the cardholder didn’t comply with return or cancellation requirements.",
+            "Customer communications: If you informed the cardholder about refund timelines or non-refundable terms, include these interactions.",
+            "Transaction logs: Show that the charge was valid and no duplicate credit was required."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"C04",
+        "evidence":[
+            "Return tracking and receipts: If the item was never returned, provide shipping records showing no return was received.",
+            "Refund confirmation: If you already processed the refund, provide a transaction record with the date and reference number.",
+            "Return policy and deadlines: Show that the customer failed to return the item within the required timeframe.",
+            "Product inspection reports: If the returned item was damaged, used, or different from the original, include photos or notes from the quality control team.",
+            "Customer communications: If you notified the customer of return requirements, include emails or chat logs."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"C05",
+        "evidence":[
+            "Proof of cancellation policy: Provide terms stating cancellation deadlines and refund conditions.",
+            "Proof of non-cancellation: Show that you didn’t receive a cancellation request before the charge.",
+            "Service usage logs: If the service was used (for example, hotel stay, gym membership), provide check-in records or access logs.",
+            "Customer communications: If you informed the cardholder about non-refundable terms, include those emails or chat logs.",
+            "Signed agreements: If the cardholder agreed to a contract with cancellation policies, include it."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"C18",
+        "evidence":[
+            "Proof of cancellation policy: Provide the terms that you presented to the customer at the time of booking.",
+            "Booking confirmation: Show that the cardholder agreed to the cancellation terms when making the reservation.",
+            "Cancellation logs: If the cardholder attempted to cancel too late, provide timestamps or customer service interactions.",
+            "Proof of refund (if applicable): Show that you already processed a refund before the dispute was filed.",
+            "No show records: If you billed the cardholder for non-arrival, provide check-in records showing that the customer didn’t show up."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"P03",
+        "evidence":[
+            "Proof of refund processing: Provide records showing you issued the credit, including transaction IDs, timestamps, and system logs.",
+            "Proof that no refund was due: If you never promised or required a refund, provide terms and conditions supporting this.",
+            "Pre-authorization or temporary hold details: If the charge was actually a pre-authorization that later dropped off, include authorization and settlement records.",
+            "Customer communications: Include email or chat transcripts where you discussed, approved, or clarified the refund.",
+            "Merchant system logs: Show any internal notes on refunds, cancellations, or transaction adjustments.",
+            "Comparison of charge and credit transactions: If the customer received a refund but confused it with a new charge, provide documentation showing both transactions."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"P05",
+        "evidence":[
+            "Proof of transaction authorization: Provide receipts, invoices, or digital confirmations showing the agreed amount.",
+            "Signed receipts or digital acknowledgment: If the cardholder signed or confirmed the amount, this serves as strong evidence.",
+            "Breakdown of charges: Itemized receipts showing base price, taxes, fees, tips, or currency conversion details.",
+            "Merchant policies: Show refund, tipping, or pricing policies that you disclosed before the transaction.",
+            "Exchange rate proof: For international transactions, provide documentation of the exchange rate at the time of processing.",
+            "Customer communications: If the cardholder reached out with concerns about the charge before disputing, include those interactions."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"C14",
+        "evidence":[
+            "Proof of cardholder authorization: Show signed receipts, emails, or agreements where the cardholder confirmed payment through Amex.",
+            "Payment records: Demonstrate that no duplicate charge exists, or provide proof of how you applied the payments.",
+            "Transaction logs: Show timestamps and approval details for the charge.",
+            "Refund confirmation: If you found a duplicate charge and already refunded it, provide evidence of the credit transaction."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"P08",
+        "evidence":[
+            "Transaction logs: Show that only one charge was successfully processed.",
+            "Payment processing records: If a duplicate did occur but was voided, reversed, or refunded, provide documentation.",
+            "Receipts and invoices: Show that the charges correspond to different transactions, dates, or services.",
+            "Recurring or installment payment agreements: If the charge is part of a subscription or payment plan, provide the agreement.",
+            "Pre-authorization and settlement proof: Demonstrate that one charge was an authorization hold that later cleared, not an actual duplicate transaction.",
+            "Customer communications: If the cardholder reached out before filing a chargeback, include any relevant interactions confirming their misunderstanding."
+        ] 
+    },
+    {
+        "network":"american express",
+        "code":"F10",
+        "evidence":[
+            "Proof of card imprint: If you obtained an imprint, provide a copy showing the Primary Account Number (PAN) and cardholder name.",
+            "Transaction logs: Show details of the transaction, including card entry method and approval status.",
+            "Surveillance footage: If available, provide video evidence showing the cardholder present at the point of sale.",
+            "Signed receipt: If you captured a signature, include a copy for verification.",
+            "Keyed No Imprint Program enrollment: If applicable, provide proof that your business is enrolled in this program."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"F24",
+        "evidence":[
+            "Proof of cardholder authorization: Provide signed receipts, online purchase confirmations, or agreement to terms.",
+            "Itemized invoice or receipt: Show how multiple charges were part of a valid transaction set.",
+            "Transaction logs: Provide timestamps, payment methods, and authorization approvals.",
+            "Refund confirmation (if applicable): Show that you already credited the customer for any duplicate charge."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"F29",
+        "evidence":[
+            "3D Secure authentication records: Show that the cardholder completed multi-factor authentication.",
+            "AVS and CID verification results: Provide evidence that the billing address and security code matched.",
+            "IP address and device fingerprinting: Show that the transaction was made from a familiar device or location.",
+            "Order confirmation and invoices: Include records of purchase confirmation sent to the cardholder.",
+            "Delivery tracking and signed receipts: If physical goods were delivered, provide tracking logs and signed delivery confirmation.",
+            "Customer communications: If the cardholder contacted you before disputing (for example, support inquiries, refund requests), include those interactions."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"F30",
+        "evidence":[
+            "Proof of EMV chip transaction: Provide logs showing you used the chip for the transaction.",
+            "Transaction logs: Show details of the transaction, including authorization method and approval status.",
+            "POS system records: Demonstrate that the terminal was chip-enabled and processed the card correctly.",
+            "Surveillance footage (if applicable): If available, provide video evidence showing the cardholder at the point of sale."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"F31",
+        "evidence":[
+            "Proof of EMV chip-and-PIN transaction: Provide logs showing you used chip-and-PIN authentication for the transaction.",
+            "Transaction logs: Show details of the transaction, including authorization method and approval status.",
+            "POS system records: Demonstrate that the terminal was chip-and-PIN enabled and processed the card correctly.",
+            "Surveillance footage (if applicable): If available, provide video evidence showing the cardholder at the point of sale."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"FR2",
+        "evidence":[
+            "Proof of enrollment status: Provide evidence that you weren’t in the Fraud Full Recourse Program at the time of the charge.",
+            "Refund confirmation (if applicable): Show that you already processed a refund before the dispute.",
+            "Transaction logs: Provide transaction details, including authorization status and fraud prevention measures you used."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"A02",
+        "evidence":[
+            "Proof of authorization: Show the valid authorization code and approval details.",
+            "Transaction logs: Demonstrate that the charge matches the authorized amount and date.",
+            "Authorization system data: Provide logs showing when and how you requested and received approval for the authorization.",
+            "Card validity confirmation: If disputed due to an expired card, prove that the charge occurred before the expiration date."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"A08",
+        "evidence":[
+            "Proof of valid authorization: Provide logs showing that you submitted the charge within the allowed timeframe.",
+            "Updated authorization records: If you obtained a new authorization, submit that proof.",
+            "Industry-specific authorization policies: If applicable (for example, hotels, car rentals), show how the charge adhered to extended authorization rules.",
+            "Transaction logs: Demonstrate that you properly submitted and received approval for the charge."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"M10",
+        "evidence":[
+            "Signed liability agreement: Provide proof that the cardholder acknowledged responsibility for damages",
+            "Itemized repair invoice: Show that the charges align with documented repair costs.",
+            "Rental agreement: Demonstrate that the cardholder accepted rental terms, including liability for damages, theft, or loss of use.",
+            "Proof of insurance waiver (if applicable): Show that the cardholder declined coverage and accepted financial responsibility."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"R03",
+        "evidence":[
+            "Proof of response submission: Show timestamps, email confirmations, or dispute platform records proving you submitted the response within the deadline.",
+            "Complete dispute documentation: If the original response lacked information, submit a full package with all required documents (for example, receipts, shipping confirmations, customer communications).",
+            "Internal records of submission process: If you handled the dispute through a third-party processor or chargeback management system, provide logs from that system.",
+            "Dispute acknowledgment from american express: If you received confirmation that your response was received but still lost the case, provide this as evidence.",
+            "Customer communications: If you could have resolved the dispute with the cardholder before escalating, provide proof of attempts to engage."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"R13",
+        "evidence":[
+            "Proof of response submission: Show timestamps, email confirmations, or chargeback system records proving you submitted the response before the deadline.",
+            "Payment processor logs: If using a third-party chargeback management system, provide records showing that the response was forwarded to american express.",
+            "Dispute case reference numbers: Include any american express dispute case numbers that can verify when you filed the response.",
+            "Customer communications: If you could have resolved the chargeback with the cardholder before escalating, provide proof of attempts to engage.",
+            "Technical issue reports: If a system failure or processing error caused the lack of response, provide documentation supporting this claim."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"P01",
+        "evidence":[
+            "Proof of authorization: Documentation showing you authorized the transaction using a valid card number.",
+            "Charge record: If you processed the charge through a payment terminal, include a record of the transaction with the correct card details.",
+            "Card imprint or digital transaction record: For manually entered transactions, an imprint or digital confirmation showing the correct card number can support your case.",
+            "Customer communication: If the cardholder later provided updated payment details, include proof of that communication.",
+            "Billing policies: Provide any terms stating that customers must update their payment methods for recurring transactions."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"P04",
+        "evidence":[
+            "Proof of proper transaction processing: Provide records showing you completed the charge as expected, including transaction IDs and timestamps.",
+            "Merchant system logs: Show internal records verifying how you processed the transaction.",
+            "Customer communications: Include email or chat logs confirming the charge, any refund discussions, or clarifications on the transaction.",
+            "Pre-authorization or temporary credit details: If the credit was a pending adjustment that later cleared, include settlement records",
+            "Comparison of credit and charge transactions: If the customer misunderstood a pending credit, provide documentation showing the final charge."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"P07",
+        "evidence":[
+            "Proof of submission date: Provide transaction records showing the exact date you processed the charge.",
+            "Industry-specific processing rules: If your business operates in an industry where delayed submissions are permitted, reference these rules.",
+            "Customer communications: Include any emails or agreements where you informed the customer of potential billing delays.",
+            "Authorization details: Show that the original authorization was valid and within american express guidelines.",
+            "Merchant system logs: Provide internal records verifying when and how you processed the transaction."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"P22",
+        "evidence":[
+            "Transaction logs: Provide details showing the card number used, authorization response, and settlement records.",
+            "Issuer authorization records: If american express approved the charge, this confirms that the card was valid at the time of purchase.",
+            "Merchant system logs: Show internal records verifying how you processed the transaction and which card details you used.",
+            "Customer communications: Include emails or chat logs where the customer acknowledges the transaction or provides card details.",
+            "Tokenization or stored credential verification: If you correctly stored and retrieved the card number, provide system logs confirming this."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"P23",
+        "evidence":[
+            "Proof of currency selection: Show that the cardholder opted into a particular currency at checkout.",
+            "Checkout confirmation: Provide invoices, receipts, or digital confirmations displaying the agreed-upon currency and amount.",
+            "Dynamic Currency Conversion (DCC) agreement: If DCC was used, provide proof that the cardholder accepted the conversion.",
+            "Exchange rate details: Show the exchange rate used at the time of the transaction.",
+            "Merchant policies: Provide terms stating how you handle currency conversion and international transactions.",
+            "Customer communications: If the cardholder inquired about currency conversion before disputing, include any relevant interactions."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"C08",
+        "evidence":[
+            "Proof of shipment and delivery: Provide tracking details, carrier confirmation, or signed delivery receipts.",
+            "Proof of digital access: For digital goods, include login records, download logs, or timestamps of product usage.",
+            "Proof of service completion: Provide appointment records, work logs, check-in confirmations, or service contracts.",
+            "Customer communications: Include any interactions confirming receipt, troubleshooting requests, or delivery inquiries.",
+            "Terms and policies: Show refund, fulfillment, and delivery policies, including agreement at checkout."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"C31",
+        "evidence":[
+            "Proof of product or service description: Provide product listings, service descriptions, and customer agreements that match what was delivered.",
+            "Proof of delivery and acceptance: If the customer signed for or confirmed receipt of the product or service, include this evidence.",
+            "Photographic evidence: Provide images of the item before shipment, including serial numbers or inspection tags.",
+            "Proof of service completion: If the dispute is related to a service, include work logs, appointment records, or signed agreements.",
+            "Customer communications: If the customer didn’t report an issue before filing the chargeback, provide any messages indicating acceptance of the product or service.",
+            "Refund and return policies: Highlight policies agreed to at checkout, especially if the customer bypassed the proper refund process."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"C32",
+        "evidence":[
+            "Proof of product or service description: Provide product listings, service descriptions, and customer agreements that match what was delivered.",
+            "Proof of delivery and acceptance: If the customer signed for or confirmed receipt of the product or service, include this evidence.",
+            "Photographic evidence: Provide images of the item before shipment, including serial numbers or inspection tags.",
+            "Inspection reports: If you checked the product before shipping or at delivery, provide quality control records.",
+            "Customer communications: If the customer didn’t report an issue before filing the chargeback, provide any messages indicating acceptance of the product or service.",
+            "Return and refund policies: Highlight policies agreed to at checkout, especially if the customer bypassed the proper refund process."
+        ]
+    },
+    {
+        "network":"american express",
+        "code":"C28",
+        "evidence":[
+            "Proof of subscription agreement: Show that the customer signed up for a recurring charge and agreed to auto-renewal.",
+            "Cancellation policy: Provide terms stating how and when customers must cancel to avoid charges.",
+            "Proof of non-cancellation: Show that the customer didn’t submit a cancellation request before the billing date.",
+            "Usage logs: For digital goods or services, provide login records, downloads, or timestamps showing product or service usage after the charge.",
+            "Customer communications: If the customer asked about cancellation but didn’t complete it, include chat logs or emails",
+            "Refund and dispute policies: Show policies regarding cancellations and refunds, especially if the subscription was non-refundable."
+        ]
+    }
+]
